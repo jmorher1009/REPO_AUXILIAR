@@ -1,0 +1,17 @@
+LTspice 26.1.1 for Windows
+Circuit: Z:\home\pili\Escritorio\FUNDAMENTOS-DE-LA-ELECTRONICA\PRACTICAS\PRACTICA_4\Circuito_3_P4_led_apagado.net
+Start Time: Wed Dec  2 12:38:06 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.256 seconds.
+Total iterations: 23
+
+Files loaded:
+Z:\home\pili\Escritorio\FUNDAMENTOS-DE-LA-ELECTRONICA\PRACTICAS\PRACTICA_4\Circuito_3_P4_led_apagado.net
+C:\users\pili\AppData\Local\LTspice\lib\cmp\standard.dio
+Z:\home\pili\Escritorio\FUNDAMENTOS-DE-LA-ELECTRONICA\PRACTICAS\PRACTICA_4\uA741.sub
+

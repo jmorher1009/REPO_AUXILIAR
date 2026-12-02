@@ -1,0 +1,16 @@
+LTspice 26.1.1 for Windows
+Circuit: Z:\home\pili\Escritorio\FUNDAMENTOS-DE-LA-ELECTRONICA\PRACTICAS\PRACTICA_4\Circuito_1_P4_tran_1V5pp.net
+Start Time: Wed Dec  2 12:36:43 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.387 seconds.
+Total iterations: 10276
+
+Files loaded:
+Z:\home\pili\Escritorio\FUNDAMENTOS-DE-LA-ELECTRONICA\PRACTICAS\PRACTICA_4\Circuito_1_P4_tran_1V5pp.net
+Z:\home\pili\Escritorio\FUNDAMENTOS-DE-LA-ELECTRONICA\PRACTICAS\PRACTICA_4\uA741.sub
+
